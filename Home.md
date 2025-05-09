@@ -1,1 +1,2 @@
-Welcome to the reserva-aulas-4090221046 wiki!
+diagramas 
+https://drive.google.com/drive/folders/1BHHVDGtu48nNXhBdrVnUPUb0L6E-OlF2?usp=sharing
