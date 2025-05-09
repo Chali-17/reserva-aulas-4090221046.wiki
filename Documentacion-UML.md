@@ -24,5 +24,5 @@ https://drive.google.com/file/d/1hP_GTXZG6s3r3LX6vKLw7c2fQ6vcAst0/view?usp=shari
 https://drive.google.com/file/d/1syW8pMgrUFxsIktayYetRhOHkKFBQCUI/view?usp=drive_link
  
 
-#carpeta de diagrmas 
+# carpeta de diagrmas 
 https://drive.google.com/drive/folders/1BHHVDGtu48nNXhBdrVnUPUb0L6E-OlF2?usp=sharing
